@@ -1,0 +1,8 @@
++-------------------MinecraftWikiServer--------------------------+
+Server Info: 1.0.0-ALPHA
+Developer: GoldenApple Studio
+Server Version: ${application.version}
+Server Formatted Version: ${application.formatted-version}
+Spring Boot Version: ${spring-boot.version}
+Spring Boot Formatted Version : ${spring-boot.formatted-version}
++----------------------------------------------------------------+

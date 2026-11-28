@@ -1,5 +1,18 @@
 spring:
+  web:
+    resources:
+      add-mappings: false
+    error:
+      whitelabel:
+        enabled: false
   application:
-    name: MinecraftWikiServer
+    name: minecraftwikiserver
 server:
-  port: 8080
+  port: 80
+
+management:
+  endpoints:
+    web:
+      base-path: /__disabled__
+  server:
+    port: -1
