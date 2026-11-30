@@ -1,4 +1,10 @@
 spring:
+  datasource:
+    url: jdbc:sqlite:app-main-database.db
+    driver-class-name: org.sqlite.JDBC
+    hikari:
+      maximum-pool-size: 1        # SQLite 写入串行，单连接最稳
+      connection-timeout: 30000
   web:
     resources:
       add-mappings: false
@@ -8,7 +14,7 @@ spring:
   application:
     name: minecraftwikiserver
 server:
-  port: 80
+  port: 8080
 
 management:
   endpoints:
