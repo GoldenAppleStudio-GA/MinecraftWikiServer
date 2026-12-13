@@ -902,6 +902,7 @@
 /com/aoapps
 /com/aoe
 /com/aoindustries
+/com/aoizz
 /com/aol
 /com/aoodax
 /com/aotasoft
@@ -1587,6 +1588,7 @@
 /com/belkatechnologies
 /com/belladati
 /com/bellotapps
+/com/bellroo
 /com/belteshazzar
 /com/belvo
 /com/bemobi
@@ -1700,6 +1702,7 @@
 /com/birbit
 /com/bird
 /com/birdeye
+/com/birebirsoft
 /com/bisahealth
 /com/biscotti-cmp
 /com/bishokudev
@@ -5924,6 +5927,7 @@
 /com/ingensi
 /com/ingonoka
 /com/ingravestudios
+/com/ingreio
 /com/ingres
 /com/ingressward
 /com/ingsoftware
@@ -6280,6 +6284,7 @@
 /com/jamiussiam
 /com/jamonapi
 /com/jamshedalamqaderi
+/com/jamybailly
 /com/janduja
 /com/janeluo
 /com/janilla
@@ -8377,6 +8382,7 @@
 /com/mitchseymour
 /com/mitchtalmadge
 /com/mitobit
+/com/mitsinsar
 /com/mitteloupe
 /com/miui
 /com/mixdesk
@@ -9871,6 +9877,7 @@
 /com/pimblott
 /com/pinapelz
 /com/pinelabsonline
+/com/pinfong
 /com/pingcap
 /com/pingen
 /com/pingidentity
@@ -10294,6 +10301,7 @@
 /com/quanno
 /com/quanode
 /com/quantagonia
+/com/quantaroute
 /com/quantarray
 /com/quantasnet
 /com/quantcast
@@ -11919,6 +11927,7 @@
 /com/stabrise
 /com/stabtechs
 /com/stackdriver
+/com/stackfloss
 /com/stackhour
 /com/stackify
 /com/stackmob
@@ -12110,6 +12119,7 @@
 /com/sumologic
 /com/sumup
 /com/sun
+/com/sunbeamforce
 /com/sundayapp
 /com/sunfusheng
 /com/sunlands
@@ -16293,6 +16303,7 @@
 /io/kloudlite
 /io/kmachine
 /io/kmaker
+/io/kmpkt
 /io/knish
 /io/knotx
 /io/knowdesk
@@ -17587,6 +17598,7 @@
 /io/vena
 /io/venable
 /io/venuu
+/io/verahub
 /io/veridia
 /io/verifnow
 /io/verik
@@ -24174,6 +24186,7 @@
 /org/umlatj
 /org/umlg
 /org/umlgraph
+/org/unbbayes
 /org/unbescape
 /org/unbroken-dome
 /org/uncommons

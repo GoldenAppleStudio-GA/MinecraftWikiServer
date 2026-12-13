@@ -5,7 +5,7 @@ import org.springframework.web.bind.*;
 import org.springframework.web.bind.annotation.*;
 import jakarta.servlet.*;
 import jakarta.servlet.http.*;
-import java.nio.channels.FileChannel;
+import java.nio.channels.*;
 import java.util.*;
 import java.sql.*;
 import java.io.*;
@@ -20,13 +20,39 @@ import org.slf4j.*;
 
 public class ServerFileIniter {
     private static final Logger logger = LoggerFactory.getLogger(ServerFileIniter.class);
-    public HashMap<String,File>  init () throws Exception{
+    public final static void init (LinkedHashMap<String,File> server_file_list) throws Exception{
+        File[] file_list_arry = server_file_list.values().toArray(new File[server_file_list.size()]);
+        String[] file_list_keys = server_file_list.keySet().toArray(new String[server_file_list.size()]);
+        for(int i = 0;i < file_list_arry.length;i++){
+            if(file_list_keys[i].endsWith("_directory")){
+                if(!file_list_arry[i].isDirectory()){
+                    logger.warn("服务器必要目录[{}]缺失",file_list_arry[i].getPath());
+                    if(!file_list_arry[i].mkdirs()){
+                        logger.error("服务器必要目录[{}]创建失败",file_list_arry[i].getPath());
+                        throw new IOException();
+                    };
+                };
+            }else {
+                if(!file_list_arry[i].isFile()){
+                    logger.warn("服务器必要文件[{}]缺失",file_list_arry[i].getPath());
+                    if(file_list_arry[i].getParentFile() != null &&  !file_list_arry[i].getParentFile().isDirectory() && !file_list_arry[i].getParentFile().mkdirs() ){
+                        logger.error("服务器必要目录[{}]创建失败",file_list_arry[i].getPath());
+                        throw new IOException();
+                    };
+                    if(!file_list_arry[i].createNewFile() && !file_list_arry[i].exists()){
+                        logger.error("服务器必要文件[{}]创建失败",file_list_arry[i].getPath());
+                        throw new IOException();
+                    };
+                };
+            };
+        };
+/*      
         HashMap<String,File> server_file_list = new HashMap<String,File>();
         server_file_list.clear();
         final File config_main = new File("./server-config.json");
         final File data_directory = new File("./data/");
         final File resource_directory = new File("./resource/");
-        final File runtime_data_directory = new  File("./.goldenapple/");
+        final File runtime_data_directory = new File("./.goldenapple/");
         final File config_directory = new File("./config/");
         //校验server-config.json
         System.clearProperty("goldenapple.file.config_main");
@@ -108,7 +134,8 @@ public class ServerFileIniter {
                 throw new IOException();
             };
         };
-//        if(!(conifg_main.createNewFile() && data_directory.mkdirs() && resource_directory.mkdirs() && runtime_data_directory.mkdirs() && config_directory.mkdirs())){};
+        if(!(conifg_main.createNewFile() && data_directory.mkdirs() && resource_directory.mkdirs() && runtime_data_directory.mkdirs() && config_directory.mkdirs())){};
         return server_file_list;
+*/
     };
 };

@@ -23,14 +23,13 @@ import org.slf4j.*;
 import java.nio.*;
 import java.nio.file.*;
 import java.net.http.*;
+import com.goldenapple.minecraftwikiserver.*;
 
 @RestController
 public class MainController {
+    private final Logger logger = LoggerFactory.getLogger(MainController.class);
     @RequestMapping(value = "/**",produces = "application/json")
-    public String MainGateWay(HttpServletRequest request){
-        Logger log = LoggerFactory.getLogger(MainController.class);
-       log.debug(String.valueOf(Runtime.getRuntime().totalMemory()));
-
-        return "{\"aaa\":111,\"bbb\":{\"ccc\":333}}";
+    public HashMap<String,File> MainGateWay(HttpServletRequest request){
+        return MinecraftWikiServerApp.get_server_file_list();
     }
 }
