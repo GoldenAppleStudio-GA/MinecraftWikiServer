@@ -1,4 +1,5 @@
 package com.goldenapple.minecraftwikiserver.start;
+import com.goldenapple.minecraftwikiserver.model.*;
 import org.springframework.stereotype.*;
 import org.springframework.web.*;
 import org.springframework.web.bind.*;
@@ -18,34 +19,36 @@ import tools.jackson.databind.*;
 import tools.jackson.databind.json.*;
 import org.slf4j.*;
 
-public class ServerFileIniter {
+public final class  ServerFileIniter {
     private static final Logger logger = LoggerFactory.getLogger(ServerFileIniter.class);
-    public final static void init (LinkedHashMap<String,File> server_file_list) throws Exception{
-        File[] file_list_arry = server_file_list.values().toArray(new File[server_file_list.size()]);
-        String[] file_list_keys = server_file_list.keySet().toArray(new String[server_file_list.size()]);
-        for(int i = 0;i < file_list_arry.length;i++){
-            if(file_list_keys[i].endsWith("_directory")){
-                if(!file_list_arry[i].isDirectory()){
-                    logger.warn("服务器必要目录[{}]缺失",file_list_arry[i].getPath());
-                    if(!file_list_arry[i].mkdirs()){
-                        logger.error("服务器必要目录[{}]创建失败",file_list_arry[i].getPath());
-                        throw new IOException();
-                    };
-                };
-            }else {
-                if(!file_list_arry[i].isFile()){
-                    logger.warn("服务器必要文件[{}]缺失",file_list_arry[i].getPath());
-                    if(file_list_arry[i].getParentFile() != null &&  !file_list_arry[i].getParentFile().isDirectory() && !file_list_arry[i].getParentFile().mkdirs() ){
-                        logger.error("服务器必要目录[{}]创建失败",file_list_arry[i].getPath());
-                        throw new IOException();
-                    };
-                    if(!file_list_arry[i].createNewFile() && !file_list_arry[i].exists()){
-                        logger.error("服务器必要文件[{}]创建失败",file_list_arry[i].getPath());
-                        throw new IOException();
-                    };
-                };
-            };
-        };
+    public final static void init (ApplicationConfigStruct file_list_obj) throws Exception{
+
+
+//        File[] file_list_arry = server_file_list.values().toArray(new File[server_file_list.size()]);
+//        String[] file_list_keys = server_file_list.keySet().toArray(new String[server_file_list.size()]);
+//        for(int i = 0;i < file_list_arry.length;i++){
+//            if(file_list_keys[i].endsWith("_directory")){
+//                if(!file_list_arry[i].isDirectory()){
+//                    logger.warn("服务器必要目录[{}]缺失",file_list_arry[i].getPath());
+//                    if(!file_list_arry[i].mkdirs()){
+//                        logger.error("服务器必要目录[{}]创建失败",file_list_arry[i].getPath());
+//                        throw new IOException();
+//                    };
+//                };
+//            }else {
+//                if(!file_list_arry[i].isFile()){
+//                    logger.warn("服务器必要文件[{}]缺失",file_list_arry[i].getPath());
+//                    if(file_list_arry[i].getParentFile() != null &&  !file_list_arry[i].getParentFile().isDirectory() && !file_list_arry[i].getParentFile().mkdirs() ){
+//                        logger.error("服务器必要目录[{}]创建失败",file_list_arry[i].getPath());
+//                        throw new IOException();
+//                    };
+//                    if(!file_list_arry[i].createNewFile() && !file_list_arry[i].exists()){
+//                        logger.error("服务器必要文件[{}]创建失败",file_list_arry[i].getPath());
+//                        throw new IOException();
+//                    };
+//                };
+//            };
+//            };
 /*      
         HashMap<String,File> server_file_list = new HashMap<String,File>();
         server_file_list.clear();

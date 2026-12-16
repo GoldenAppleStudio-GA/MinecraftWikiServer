@@ -1,5 +1,6 @@
 package com.goldenapple.minecraftwikiserver.control;
 
+import com.goldenapple.minecraftwikiserver.model.ApplicationConfigStruct;
 import org.springframework.stereotype.*;
 import org.springframework.web.*;
 import org.springframework.web.bind.*;
@@ -29,7 +30,7 @@ import com.goldenapple.minecraftwikiserver.*;
 public class MainController {
     private final Logger logger = LoggerFactory.getLogger(MainController.class);
     @RequestMapping(value = "/**",produces = "application/json")
-    public HashMap<String,File> MainGateWay(HttpServletRequest request){
+    public ApplicationConfigStruct MainGateWay(HttpServletRequest request){
         return MinecraftWikiServerApp.get_server_file_list();
     }
 }

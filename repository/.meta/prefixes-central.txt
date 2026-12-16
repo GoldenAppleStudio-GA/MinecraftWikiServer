@@ -518,6 +518,7 @@
 /com/aheaditec
 /com/ahimsasystems
 /com/ahirajustice
+/com/ahmadre
 /com/ahmedjazzar
 /com/ahome-it
 /com/ahyakamil
@@ -856,6 +857,7 @@
 /com/anshulpatro
 /com/ansill
 /com/ansvia
+/com/answel
 /com/antaler
 /com/antdigital
 /com/antelopesystem
@@ -1556,6 +1558,7 @@
 /com/becker-freelance
 /com/becomap
 /com/bedatadriven
+/com/bedirhanyenilmez
 /com/bedrockstreaming
 /com/bee
 /com/bee-spoon
@@ -1732,6 +1735,7 @@
 /com/bitsapplied
 /com/bitsfabrik
 /com/bitso
+/com/bitsofbigdata
 /com/bittokazi
 /com/bitwarden
 /com/biulinkpay
@@ -2125,6 +2129,7 @@
 /com/callstack
 /com/calmlens
 /com/calpano
+/com/cambrixapi
 /com/camelioflux
 /com/camelmailer
 /com/campudus
@@ -3478,6 +3483,7 @@
 /com/dingqw
 /com/dingtalk
 /com/dingxiang-inc
+/com/dinhphu28
 /com/dinoconfig
 /com/dinstone
 /com/dinuberinde
@@ -3774,6 +3780,7 @@
 /com/easypost
 /com/easypre
 /com/easyrong
+/com/easyslo
 /com/easyvaas
 /com/eatthepath
 /com/ebay
@@ -4921,10 +4928,12 @@
 /com/getkeepsafe
 /com/getkluck
 /com/getkosh
+/com/getleal
 /com/getlingara
 /com/getmagicpush
 /com/getmati
 /com/getmcpulse
+/com/getnexbit
 /com/getofficepdf
 /com/getout-tlv
 /com/getpebble
@@ -5759,6 +5768,7 @@
 /com/idfy
 /com/idilia
 /com/idiotalex
+/com/idkidknow
 /com/idmelabs
 /com/idmission
 /com/idontchop
@@ -5790,6 +5800,7 @@
 /com/iiifi
 /com/iinteractive
 /com/ijson
+/com/ijustsharing
 /com/ikameglobal
 /com/ikangtai
 /com/ikasoa
@@ -6858,6 +6869,7 @@
 /com/kedauis
 /com/keenencharles
 /com/keepersecurity
+/com/keewano
 /com/keiferstone
 /com/keimons
 /com/keithbranton
@@ -9272,6 +9284,7 @@
 /com/omnibaker
 /com/omnibuf
 /com/omniconvert
+/com/omnider
 /com/omnipasteapp
 /com/omnisci
 /com/omnistrate
@@ -9872,6 +9885,7 @@
 /com/pigumer
 /com/piiano
 /com/piifirewall
+/com/pikcn
 /com/piksel
 /com/pilosa
 /com/pimblott
@@ -10009,6 +10023,7 @@
 /com/portingle
 /com/portlandwebworks
 /com/portletguru
+/com/portoperatingsystem
 /com/portto
 /com/posadskiy
 /com/positiondev
@@ -10677,6 +10692,7 @@
 /com/rimerosolutions
 /com/rimlook
 /com/rindap
+/com/rinekri
 /com/ringbufferlab
 /com/ringcentral
 /com/ringwillow
@@ -12627,6 +12643,7 @@
 /com/theodo
 /com/theogayet
 /com/theokanning
+/com/theolincke
 /com/theonlytails
 /com/theoremlp
 /com/theoremreach
@@ -13433,6 +13450,7 @@
 /com/vectornorthsystems
 /com/vectorprint
 /com/vedixinfotech
+/com/vedulo
 /com/veeroute
 /com/vegardit
 /com/vektorsoft
@@ -14798,6 +14816,7 @@
 /dev
 /digital
 /dinistiq
+/direct
 /directory
 /directory-asn1
 /directory-authx
@@ -15417,6 +15436,7 @@
 /io/cloudex
 /io/cloudflight
 /io/cloudlayer
+/io/cloudnativedata
 /io/cloudonix
 /io/cloudracer
 /io/cloudreactor
@@ -15505,6 +15525,7 @@
 /io/cratis
 /io/crawlab
 /io/crawlfox
+/io/crela
 /io/cresco
 /io/crnk
 /io/cronapp
@@ -16434,6 +16455,7 @@
 /io/litego
 /io/liteguard
 /io/litterat
+/io/littlefriend
 /io/littlehorse
 /io/livehive
 /io/livekit
@@ -16738,6 +16760,7 @@
 /io/oolon
 /io/oopsie
 /io/open-banking
+/io/openanalyticsevents
 /io/openapiprocessor
 /io/openapitools
 /io/openbone
@@ -17194,6 +17217,7 @@
 /io/shick
 /io/shiftleft
 /io/shipbook
+/io/shipink
 /io/shipsy
 /io/shortway
 /io/shulie
@@ -20097,6 +20121,7 @@
 /org/brioscia
 /org/broadinstitute
 /org/broadleafcommerce
+/org/brokspace
 /org/broskiclan
 /org/brotli
 /org/browsermob
