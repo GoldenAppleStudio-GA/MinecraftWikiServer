@@ -191,6 +191,7 @@
 /com/2oi7
 /com/2pi-expressions
 /com/2train395
+/com/2wpower
 /com/321wing
 /com/35liuqi
 /com/37audits
@@ -1389,6 +1390,7 @@
 /com/ayvacs
 /com/azaptree
 /com/azavea
+/com/azayr
 /com/azerion
 /com/azikar24
 /com/azimo
@@ -1824,6 +1826,7 @@
 /com/bluetrainsoftware
 /com/blukii
 /com/blurscope
+/com/blusalt
 /com/bluslee
 /com/bluurr
 /com/bmailu
@@ -2893,6 +2896,7 @@
 /com/couchace
 /com/couchbase
 /com/countvajhula
+/com/coupelo
 /com/courier
 /com/coveo
 /com/coverity
@@ -3075,6 +3079,7 @@
 /com/dajudge
 /com/daktela
 /com/dakuupa
+/com/dalinplug
 /com/dallaslu
 /com/damavis
 /com/dameng
@@ -3522,6 +3527,7 @@
 /com/dittofederal
 /com/diva-e
 /com/divconq
+/com/diveluxsaunahat
 /com/dividat
 /com/dividezero
 /com/divinecloud
@@ -3671,6 +3677,7 @@
 /com/driver733
 /com/drivetribe
 /com/drixt
+/com/drmaroc
 /com/drobisch
 /com/droideep
 /com/droidenx
@@ -3939,6 +3946,7 @@
 /com/em248
 /com/emaginalabs
 /com/emailage
+/com/emailawesome
 /com/emailit
 /com/emaraic
 /com/emarsys
@@ -4040,6 +4048,7 @@
 /com/eoysky
 /com/epagagames
 /com/epages
+/com/epahichan
 /com/epam
 /com/epayethiopia
 /com/epion-t3
@@ -4777,6 +4786,7 @@
 /com/gabrielittner
 /com/gabrielthecode
 /com/gabstudios
+/com/gacfox
 /com/gainsight
 /com/galarzaa
 /com/galatechnology
@@ -4930,6 +4940,7 @@
 /com/getkosh
 /com/getleal
 /com/getlingara
+/com/getlooka
 /com/getmagicpush
 /com/getmati
 /com/getmcpulse
@@ -4940,6 +4951,7 @@
 /com/getperka
 /com/getphyllo
 /com/getpinwheel
+/com/getroamify
 /com/getsentry
 /com/getshoutout
 /com/getstoryteller
@@ -4963,6 +4975,7 @@
 /com/ggasoftware
 /com/ghabie
 /com/ghdiri
+/com/gherynos
 /com/ghgande
 /com/ghostchu
 /com/ghosthack
@@ -5145,6 +5158,7 @@
 /com/graqr
 /com/grarcht
 /com/gravatar
+/com/gravicode
 /com/gravitondigital
 /com/gravity
 /com/gravity9
@@ -5728,12 +5742,14 @@
 /com/icapps
 /com/icasue
 /com/icebrown
+/com/icecreamqaq
 /com/icegreen
 /com/icemachined
 /com/icemobile
 /com/iceolive
 /com/icepanel
 /com/icerockdev
+/com/iceteagroup
 /com/iceteck
 /com/icexls
 /com/icexxx
@@ -6547,6 +6563,7 @@
 /com/jlhood
 /com/jlpka
 /com/jmethods
+/com/jmhrb
 /com/jmuscles
 /com/jnape
 /com/jnericks
@@ -7002,6 +7019,7 @@
 /com/klime
 /com/klinec
 /com/klinkerapps
+/com/kliques
 /com/kliuchkovskii
 /com/kllso
 /com/kloenlansfiel
@@ -7036,6 +7054,7 @@
 /com/kobayami
 /com/kochava
 /com/kodality
+/com/kodbrew
 /com/kodcu
 /com/koddi
 /com/kodeblox
@@ -7620,6 +7639,7 @@
 /com/logicommerce
 /com/logicovercode
 /com/logicsoftsac
+/com/logicwarez
 /com/logikaldb
 /com/logimethods
 /com/loginformant
@@ -8508,6 +8528,7 @@
 /com/monadiccloud
 /com/monarchapis
 /com/monark-markets
+/com/monaryo
 /com/monator
 /com/monchstudio
 /com/monday-consulting
@@ -8519,6 +8540,7 @@
 /com/moneyoyo
 /com/mongodb
 /com/mongoplus
+/com/monindo
 /com/monitglass
 /com/monitorjbl
 /com/monits
@@ -9682,6 +9704,7 @@
 /com/paxleones
 /com/paxos
 /com/paxovision
+/com/pay
 /com/pay-chorus
 /com/pay-cross
 /com/payabbhi
@@ -10171,6 +10194,7 @@
 /com/pulsepoint
 /com/pulumi
 /com/pumpkinor
+/com/pumpup
 /com/punchthrough
 /com/puntoycomalab
 /com/pupilcc
@@ -10202,6 +10226,7 @@
 /com/pushtorefresh
 /com/pushwoosh
 /com/putao
+/com/putridparrot
 /com/pvryan
 /com/pvsstudio
 /com/pwinckles
@@ -10487,6 +10512,7 @@
 /com/ratutech
 /com/raufferlobo
 /com/ravasta
+/com/ravcube
 /com/raveer
 /com/ravellosystems
 /com/raven-computing
@@ -10972,6 +10998,7 @@
 /com/samuraism
 /com/samvaads
 /com/samvidalabs
+/com/sanathupadhya
 /com/sancromeu
 /com/sanctionco
 /com/sandeepkaul
@@ -11784,6 +11811,7 @@
 /com/sonyericsson
 /com/sonymobile
 /com/sop4j
+/com/sophiloop
 /com/sopinet
 /com/sopranoworks
 /com/sorcix
@@ -11887,6 +11915,7 @@
 /com/spreadthesource
 /com/spredfast
 /com/spreeai
+/com/spreedly
 /com/spren
 /com/sprhibrad
 /com/spring4all
@@ -11934,6 +11963,7 @@
 /com/sschr15
 /com/ssg
 /com/sshtools
+/com/ssojet
 /com/ssomai
 /com/ssoready
 /com/sta-soft
@@ -12008,6 +12038,7 @@
 /com/steercrew
 /com/stehno
 /com/steinf
+/com/stellarchiptech
 /com/stellariver
 /com/stellarstation
 /com/stenopolz
@@ -12067,6 +12098,7 @@
 /com/streese
 /com/streetcodevn
 /com/streethawk
+/com/strims
 /com/stringboot
 /com/stringee
 /com/stringflow
@@ -12499,6 +12531,7 @@
 /com/tempoiq
 /com/tenable
 /com/tenadolanter
+/com/tenavu
 /com/tencent
 /com/tencentcloud
 /com/tencentcloudapi
@@ -12686,6 +12719,7 @@
 /com/thirdweb
 /com/thirtyai
 /com/thisux
+/com/thitsaworks
 /com/thizzer
 /com/thomandretti
 /com/thomaschoo
@@ -13313,6 +13347,7 @@
 /com/us-forever
 /com/usabilla
 /com/usalko
+/com/useanvil
 /com/usebila
 /com/usebutton
 /com/useceleris
@@ -13487,6 +13522,7 @@
 /com/versal
 /com/versiobit
 /com/versioneye
+/com/versionfloor
 /com/versionone
 /com/vertabelo
 /com/vertama
@@ -14116,6 +14152,7 @@
 /com/xb-custom
 /com/xbctechnologies
 /com/xboxng
+/com/xbytestudios
 /com/xcbd-monitor
 /com/xceder
 /com/xcelapp
@@ -15073,6 +15110,7 @@
 /io/agodadev
 /io/agora
 /io/agrest
+/io/agrippa
 /io/agroal
 /io/aiactiv
 /io/aicactus
@@ -15256,6 +15294,7 @@
 /io/bigconnect
 /io/bigdime
 /io/bigio
+/io/biglup
 /io/bigwig
 /io/bildirim
 /io/bill24
@@ -15283,6 +15322,7 @@
 /io/bitzl
 /io/biza
 /io/bkbn
+/io/blackbird
 /io/blackstripe
 /io/blankonline
 /io/blep
@@ -15822,6 +15862,7 @@
 /io/firedome
 /io/fireflysoftware
 /io/firestore4k
+/io/fishjam
 /io/fission
 /io/fixentropy
 /io/fixprotocol
@@ -15988,6 +16029,7 @@
 /io/hackle
 /io/halahutskyi
 /io/halkyon
+/io/hamla
 /io/hanko
 /io/happyharbor
 /io/hapticlabs
@@ -16294,6 +16336,7 @@
 /io/kenkai
 /io/keploy
 /io/kermoss
+/io/keroseen
 /io/kestra
 /io/kestros
 /io/kettufy
@@ -16661,6 +16704,7 @@
 /io/narayana
 /io/nary
 /io/nashid
+/io/nasumilu
 /io/nativeblocks
 /io/natix
 /io/nats
@@ -17237,6 +17281,7 @@
 /io/simpleishard
 /io/simplesource
 /io/simplicite
+/io/simps
 /io/siniavtsev
 /io/sinistral
 /io/sipstack
@@ -19328,6 +19373,7 @@
 /net/simno
 /net/simondieterle
 /net/simonix
+/net/simonovski
 /net/simonvt
 /net/simpledynamics
 /net/sinetstream
@@ -21175,6 +21221,7 @@
 /org/godotengine
 /org/goduun
 /org/gofeatureflag
+/org/goldenquran
 /org/golo-lang
 /org/gomoob
 /org/gonn
@@ -22695,6 +22742,7 @@
 /org/nuisto
 /org/nuiton
 /org/numenta
+/org/numstore
 /org/nutz
 /org/nuunframework
 /org/nwolfhub
@@ -23207,6 +23255,7 @@
 /org/psywerx
 /org/ptash
 /org/pubcoi
+/org/pubsign
 /org/puimula
 /org/pulloid
 /org/pumpkinmc
@@ -23751,6 +23800,7 @@
 /org/smyld
 /org/snakeyaml
 /org/snapdir
+/org/snapfx
 /org/snapscript
 /org/snf4j
 /org/snikket
@@ -23881,6 +23931,7 @@
 /org/streamingalgorithms
 /org/streamingpool
 /org/streampipes
+/org/streamrune
 /org/streum
 /org/stripesframework
 /org/stripesstuff
@@ -24257,6 +24308,7 @@
 /org/vaslabs
 /org/vastblue
 /org/vatplanner
+/org/vaxcer
 /org/vcsreader
 /org/vdaas
 /org/vechain

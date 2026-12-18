@@ -1,4 +1,4 @@
 package com.goldenapple.minecraftwikiserver.model;
 
-public class HttpRequestStruct {
+public final class HttpRequestStruct {
 }

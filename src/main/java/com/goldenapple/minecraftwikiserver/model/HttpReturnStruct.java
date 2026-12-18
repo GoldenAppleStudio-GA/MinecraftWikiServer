@@ -1,4 +1,4 @@
 package com.goldenapple.minecraftwikiserver.model;
 
-public class HttpReturnStruct {
+public final class HttpReturnStruct {
 }

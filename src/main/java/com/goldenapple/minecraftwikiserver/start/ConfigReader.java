@@ -19,7 +19,7 @@ import tools.jackson.databind.*;
 import tools.jackson.databind.json.*;
 import org.slf4j.*;
 
-public class ConfigReader {
+public final class ConfigReader {
     public  ConfigReader(HashMap<String,File> file_list ){
 
     };
