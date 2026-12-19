@@ -778,6 +778,7 @@
 /com/anasoft
 /com/anatawa12
 /com/anatdx
+/com/anatero
 /com/anbai
 /com/anbillon
 /com/ancevt
@@ -1502,6 +1503,7 @@
 /com/base2art
 /com/base4j
 /com/basebeta
+/com/basefyio
 /com/basgeekball
 /com/bashhead
 /com/basho
@@ -3077,6 +3079,7 @@
 /com/daioware
 /com/daiyc
 /com/dajudge
+/com/dakalami
 /com/daktela
 /com/dakuupa
 /com/dalinplug
@@ -3946,6 +3949,7 @@
 /com/em248
 /com/emaginalabs
 /com/emailage
+/com/emailauthn
 /com/emailawesome
 /com/emailit
 /com/emaraic
@@ -4850,6 +4854,7 @@
 /com/geccocrawler
 /com/geckotechnology
 /com/gedankenfish
+/com/geekailab
 /com/geekinasuit
 /com/geekorum
 /com/geektastes
@@ -4927,6 +4932,7 @@
 /com/getfeedbackkit
 /com/getfounderhq
 /com/getfront
+/com/getgist
 /com/getglyf
 /com/gethalfpint
 /com/getinch
@@ -5067,6 +5073,7 @@
 /com/gnosly
 /com/go2wheel
 /com/goaffpro
+/com/gobbodatumlabs
 /com/gobistories
 /com/gocardless
 /com/gocartpay
@@ -7689,6 +7696,7 @@
 /com/lotiqlab
 /com/lotsofpixelsstudios
 /com/lottie4j
+/com/lottieflex
 /com/lotusflare
 /com/loudsight
 /com/louis993546
@@ -8616,6 +8624,7 @@
 /com/moxtra
 /com/moyasar
 /com/moyodream
+/com/moyoung
 /com/moz
 /com/mozafaq
 /com/mozihe
@@ -8833,6 +8842,7 @@
 /com/nealk
 /com/neaos
 /com/nearbuy
+/com/nearcord
 /com/nearform
 /com/nearsoft
 /com/nebhale
@@ -10489,6 +10499,7 @@
 /com/rapid7
 /com/rapidclipse
 /com/rapiddweller
+/com/rapidocui
 /com/rapidoreach
 /com/rapimoney
 /com/raposza
@@ -13673,6 +13684,7 @@
 /com/vnprogramming
 /com/vocabloot
 /com/vocalabs
+/com/vocalstack
 /com/vodafone
 /com/vodori
 /com/vogella
@@ -14160,6 +14172,7 @@
 /com/xclite
 /com/xconns
 /com/xd
+/com/xdadan
 /com/xdev-software
 /com/xdyan
 /com/xe
@@ -16926,6 +16939,7 @@
 /io/perms
 /io/persona3
 /io/personium
+/io/pfaulabs
 /io/pfpt
 /io/phasetwo
 /io/piano
@@ -17151,6 +17165,7 @@
 /io/rownd
 /io/rqlite
 /io/rqndomhax
+/io/rrmobile
 /io/rsocket
 /io/rstream
 /io/rtdi
@@ -17650,6 +17665,7 @@
 /io/validly
 /io/valkey
 /io/valkyrja
+/io/valorio
 /io/valyrix
 /io/vamp
 /io/vangogiel
@@ -17710,6 +17726,7 @@
 /io/warp10
 /io/warranted
 /io/waseem
+/io/watchdog
 /io/wavebeans
 /io/waveshaper
 /io/waylay
