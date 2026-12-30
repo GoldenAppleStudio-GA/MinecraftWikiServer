@@ -15,12 +15,14 @@ spring:
     name: minecraftwikiserver
     version: 1.0.0-ALPHA
     group: goldenapple
+  ssl:
+    bundle:
+      pem:
+        web:
+          reload-on-update: true
+          keystore:
+            certificate: "file:./certs/chain.pem"
+            private-key: "file:./certs/key.pem"
 server:
-  port: 80
-
-management:
-  endpoints:
-    web:
-      base-path: /__disabled__
-  server:
-    port: -1
+  ssl:
+    bundle: web

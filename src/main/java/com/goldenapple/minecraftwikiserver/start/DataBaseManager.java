@@ -14,10 +14,10 @@ import java.nio.*;
 import java.nio.file.*;
 import java.net.*;
 import java.net.http.*;
-import org.sqlite.*;
-import org.sqlite.jdbc4.*;
-import org.sqlite.core.*;
-import org.sqlite.date.*;
+//import org.sqlite.*;
+//import org.sqlite.jdbc4.*;
+//import org.sqlite.core.*;
+//import org.sqlite.date.*;
 
 import com.goldenapple.minecraftwikiserver.start.*;
 import tools.jackson.databind.*;

@@ -4,7 +4,7 @@
     <option name="WORKING_DIRECTORY" value="D:\project\MinecraftWikiServer\test-run" />
     <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
     <option name="ALTERNATIVE_JRE_PATH" value="25 (2)" />
-    <module name="MinecraftWikiServer" />
+    <module name="minecraftwikiserver" />
     <method v="2">
       <option name="RunConfigurationTask" enabled="true" run_configuration_name="minecraftwikiserver [clean,package]" run_configuration_type="MavenRunConfiguration" />
     </method>
